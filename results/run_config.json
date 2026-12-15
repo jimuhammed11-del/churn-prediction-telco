@@ -1,0 +1,16 @@
+{
+  "data": "../data/Telco-Customer-Churn.csv",
+  "out": "../results",
+  "repeats": 2,
+  "perm_repeats": 20,
+  "horizon_months": 12,
+  "accept_rates": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "offer_costs": [
+    20.0,
+    50.0
+  ]
+}
